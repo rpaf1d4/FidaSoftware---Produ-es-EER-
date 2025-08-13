@@ -1,0 +1,226 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "Init_SistemException&Sequence_4",
+        "TransactionItem&StateMachine_1",
+        "SystemException&StateMachine_1",
+        "BusinessException&StateMachine_1",
+        "TransactionNumber&StateMachine_1",
+        "Config&StateMachine_1",
+        "RetryNumber&StateMachine_1",
+        "TransactionField2&StateMachine_1",
+        "TransactionField1&StateMachine_1",
+        "TransactionID&StateMachine_1",
+        "ConsecutiveSystemExceptions&StateMachine_1",
+        "businessBoolean&StateMachine_1",
+        "pathUserFDSW&StateMachine_1",
+        "FolderOnedrive&StateMachine_1",
+        "_startTimer&StateMachine_1",
+        "TransactionDataBase&StateMachine_1",
+        "pathUser&Sequence_47",
+        "TransactionDataBaseIsNull&Sequence_54",
+        "TransactionDataBaseIsCheck&Sequence_54",
+        "ShouldStop&Sequence_25",
+        "_countPendentes&State_1",
+        "_countPendentesSistema&State_1",
+        "_countConcluidas&State_1",
+        "_endTimer&Sequence_42",
+        "__tempoExecucao&Sequence_42",
+        "__tempoFormatado&Sequence_42",
+        "_bdConcluidos&Sequence_42",
+        "__tempoMedio&Sequence_42",
+        "__calcTotalLancado&Sequence_42",
+        "__calcTaxaConclusao&Sequence_42",
+        "__tempoConvertido&Sequence_42",
+        "_bdEndProcess&Sequence_49",
+        "_bdPendentes&Sequence_49",
+        "_bdPendentesSistema&Sequence_49"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_OrchestratorQueueName",
+        "in_OrchestratorQueueFolder"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Framework/KillAllProcesses.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Framework/InitAllApplications.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "btnFuncao&Sequence_10",
+        "keyString&Sequence_10",
+        "keyObject&Sequence_10",
+        "_Password&Sequence_9",
+        "PASTA&Sequence_9",
+        "ErickPerceval&Sequence_9",
+        "Robot04&Sequence_9",
+        "Robot03&Sequence_9",
+        "Robot02&Sequence_9",
+        "Robot01&Sequence_9",
+        "FilePath&Sequence_9"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "out_SistemException",
+        "in_userPathSGA",
+        "in_Config"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Framework/GetTransactionData.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "getDatabase&Sequence_1",
+        "numLinha&Sequence_1",
+        "varRegistro&Sequence_1",
+        "index&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "io_TransactionDataBase",
+        "io_TransactionID",
+        "io_folderOneDrive",
+        "io_TransactionNumber",
+        "in_Config",
+        "out_TransactionItem",
+        "out_TransactionField1",
+        "out_TransactionField2"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Framework/SetTransactionStatus.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "TransactionField2&Sequence_14",
+        "businessBoolean&Sequence_14",
+        "TransactionNumber&Sequence_14",
+        "QueueRetry&Sequence_17",
+        "ScreenshotPath&Sequence_17"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_businessBoolean",
+        "in_BusinessException",
+        "in_TransactionField1",
+        "in_TransactionField2",
+        "in_TransactionID",
+        "in_SystemException",
+        "in_Config",
+        "in_TransactionItem",
+        "io_RetryNumber",
+        "io_TransactionNumber",
+        "io_ConsecutiveSystemExceptions"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Framework/Process.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "btnFuncao&Sequence_72",
+        "keyString&Sequence_84",
+        "ListaPermitida&Flowchart_1",
+        "Matches&Sequence_77",
+        "_textMp&Sequence_66",
+        "pattern&Sequence_66",
+        "NumLancamento&Flowchart_1",
+        "BusinessBoolean&Flowchart_1",
+        "TransactionField2&Flowchart_1",
+        "EndDate&Flowchart_1",
+        "TransactionNumber&Flowchart_1",
+        "ErrorMP&Flowchart_1",
+        "ErrorValue&Flowchart_1"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "io_folderOnedrive",
+        "io_TransactionNumber",
+        "io_userPathSGA",
+        "in_TransactionItem",
+        "in_Config"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Framework/InitAllSettings.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "dt_SettingsAndConstants&Sequence_5",
+        "dt_Assets&Sequence_6",
+        "AssetValue&Sequence_11"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_ConfigFile",
+        "in_ConfigSheets",
+        "out_Config"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Framework/CloseAllApplications.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Argamassa/Argamassa - Produção/Argamassa.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "StartDate&Sequence_1",
+        "EndDate&Sequence_1",
+        "Etapa&Sequence_1",
+        "SubLote&Sequence_1",
+        "Equipamento&Sequence_1",
+        "Ficha&Sequence_1",
+        "Encarregado&Sequence_1",
+        "Quantidade&Sequence_1",
+        "ValueBD&Sequence_1",
+        "Arquivo&Sequence_1",
+        "Referencia&Sequence_11",
+        "Linha&Sequence_11",
+        "ID&Sequence_11",
+        "cID&Sequence_11",
+        "cRef&Sequence_11",
+        "E1&Sequence_5",
+        "C3&Sequence_5",
+        "C4&Sequence_5",
+        "c1&Sequence_19",
+        "Salvar&Sequence_19",
+        "res&Sequence_18",
+        "Key&Sequence_31",
+        "Fct&Sequence_31",
+        "Pend&Sequence_25",
+        "Pendente&Sequence_25",
+        "Ref&Sequence_25",
+        "Refi&Sequence_25"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

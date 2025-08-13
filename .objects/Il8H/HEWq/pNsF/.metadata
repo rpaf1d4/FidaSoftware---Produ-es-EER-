@@ -1,0 +1,14 @@
+﻿{
+  "Id": "pNsFC-b530SKefeSAyaZXA",
+  "Reference": "_rg2LhDN2kaxZz0ryAvJuA/pNsFC-b530SKefeSAyaZXA",
+  "ParentRef": "_rg2LhDN2kaxZz0ryAvJuA/HEWquVzxRkaS5mLmtuWSdw",
+  "Name": "Falta Materia Prima",
+  "Type": "Screen",
+  "TaxonomyType": "Screen",
+  "Created": "2023-08-22T11:03:15.5861002Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=23.6.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=23.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "Updated": "2023-08-22T11:03:15.5861002Z"
+}
